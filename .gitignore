@@ -30,4 +30,3 @@ Thumbs.db
 # Testing
 coverage/
 .nyc_output/
-config.bat
